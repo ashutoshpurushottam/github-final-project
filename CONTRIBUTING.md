@@ -1,5 +1,7 @@
 # Contributing
 
+All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
+
 Thank you for considering a contribution to the Simple Interest Calculator. This project is open to the community, and contributions that improve the script, documentation, or examples are welcome.
 
 ## How to contribute
